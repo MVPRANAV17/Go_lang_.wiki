@@ -17,4 +17,7 @@ Welcome to the Go_lang_ wiki!
 
 <img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/4b02034b-f86c-4575-a378-af931064fa27">
 
-5)
+5)BUILD GO
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/82648ac1-25b6-4bd5-9ef2-feca65008a64">
+

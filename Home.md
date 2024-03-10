@@ -25,4 +25,10 @@ Welcome to the Go_lang_ wiki!
 
 <img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/20e1a300-4920-4860-91da-ea2c3aae68db">
 
+7)CREATE A NEW MODULE
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/e28f986d-c0d3-4025-8484-f6ecd4cd7203">
+
+8)
+
 

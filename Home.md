@@ -53,4 +53,7 @@ Welcome to the Go_lang_ wiki!
 
 <img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/b3016a0f-92db-40f3-8f12-87f94d9b9da7">
 
+12)COMPRESSING THE SIZE OF DOCKER IMAGES
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/677dd92b-8e21-45b8-a478-118e0ac58ecf">
 

@@ -41,5 +41,16 @@ Welcome to the Go_lang_ wiki!
 
 <img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/17da2582-99a7-4187-88a5-a01500b7575f">
 
+11)DOCKER IMAGE CREATION
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/2ba750c0-678b-4dfa-bbb4-ba893a427dbc">
+
+12)DOCKER
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/1e9924dd-bb08-485e-b0a6-89d40dd7041d">
+
+13)OUTPUT RUNNING USING DOCKER
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/b3016a0f-92db-40f3-8f12-87f94d9b9da7">
 
 

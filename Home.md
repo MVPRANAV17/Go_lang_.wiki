@@ -29,6 +29,17 @@ Welcome to the Go_lang_ wiki!
 
 <img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/e28f986d-c0d3-4025-8484-f6ecd4cd7203">
 
-8)
+8)CREATING SIMPLE WEB SERVER USING GO LANG
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/e58328eb-7ceb-45d9-9046-c8f8a6665ac0">
+
+9)RUNNING IN WEBSITE USING ENDPOINT(/name)
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/b71e3639-24df-4ca3-b2c1-87d16507cd2b">
+
+10)RUNNING USING POSTMAN
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/17da2582-99a7-4187-88a5-a01500b7575f">
+
 
 

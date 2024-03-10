@@ -5,6 +5,16 @@ Welcome to the Go_lang_ wiki!
 
 <img width="484" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/40f2f7be-0ec1-4391-9634-21732f141cf6">
 
-2)INSTALL THE EXTENSION IN VS CODE
+2)INSTALLED THE EXTENSION IN VS CODE
 
-![image](https://github.com/MVPRANAV17/Go_lang_/assets/111414619/31d60892-c084-4455-b7ea-f7cfccfb101e)
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/fe136812-133e-42fd-9648-8b45f8b3273f">
+
+3)INSTALLED POSTMAN
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/63639f1b-ca19-4de3-bca4-729a11b1a33e">
+
+4)GET STARTED IN GO OFFICIAL WEBSITE
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/4b02034b-f86c-4575-a378-af931064fa27">
+
+5)

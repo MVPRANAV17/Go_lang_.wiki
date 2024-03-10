@@ -57,3 +57,6 @@ Welcome to the Go_lang_ wiki!
 
 <img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/677dd92b-8e21-45b8-a478-118e0ac58ecf">
 
+13)PUSHING THE IMAGE IN DOCKER
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/db94b7c6-4cf3-4a19-ad03-de4e2b93e092">

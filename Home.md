@@ -21,3 +21,8 @@ Welcome to the Go_lang_ wiki!
 
 <img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/82648ac1-25b6-4bd5-9ef2-feca65008a64">
 
+6)USING AN EXTERNAL PACKAGE AS A FUNCTION
+
+<img width="960" alt="image" src="https://github.com/MVPRANAV17/Go_lang_/assets/111414619/20e1a300-4920-4860-91da-ea2c3aae68db">
+
+
